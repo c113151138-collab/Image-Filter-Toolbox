@@ -2,7 +2,7 @@
 
 > 上傳（或用範例／相機）一張圖片，用六種影像處理功能即時比較處理前後，並下載結果。
 
-**🔗 執行網址（免安裝，點開即用）：<[https://【你的app名】.streamlit.app](https://image-filter-toolbox-9wdduilftnkpr5f8avmn2h.streamlit.app/)>**
+**🔗 執行網址（免安裝，點開即用）：<https://image-filter-toolbox-9wdduilftnkpr5f8avmn2h.streamlit.app/>**
 
 > 首次開啟若 App 休眠，請稍候數十秒喚醒。
 
